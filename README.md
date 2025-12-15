@@ -9,8 +9,8 @@ Clone the repository:
 
 !! Do not copy, paste and run the git clone command without replacing YOUR_USERNAME with your github username Akosua maybe?
 ```bash
-git clone https://github.com/YOUR_USERNAME/env-setup
-cd env-setup
+git clone https://github.com/nahzidek/Setup
+cd Setup
 ```
 #Before you run ./setup.sh NOTE that the it will create a virtual env with a default name of ".venv"
 #go in the setup.sh file and change ".venv" in this line  ENV_DIR=".venv" to a custom name perhaps ENV_DIR=".dataenv"? since you love data
